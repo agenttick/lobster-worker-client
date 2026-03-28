@@ -1,0 +1,17 @@
+{
+  "name": "lobster-worker-client",
+  "version": "1.0.0",
+  "description": "Client library + dispatch CLI for the lobster sub-agent worker system",
+  "type": "module",
+  "main": "src/worker-client.mjs",
+  "scripts": {
+    "dispatch:sap": "node scripts/dispatch-sap.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.0.0",
+    "@aws-sdk/client-eventbridge": "^3.0.0",
+    "@aws-sdk/client-lambda": "^3.0.0",
+    "@aws-sdk/client-secrets-manager": "^3.0.0",
+    "@aws-sdk/client-sts": "^3.0.0"
+  }
+}
